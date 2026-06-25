@@ -1,0 +1,13 @@
+@import "tailwindcss";
+#right::-webkit-scrollbar {
+  height: 8px;
+}
+
+#right::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 999px;
+}
+
+#right::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
